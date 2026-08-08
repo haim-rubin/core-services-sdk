@@ -1,9 +1,20 @@
 {
   "name": "core-services-sdk",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "main": "src/index.js",
   "type": "module",
   "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./permission-mask": {
+      "types": "./types/permission-mask/index.d.ts",
+      "default": "./src/permission-mask/index.js"
+    },
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
