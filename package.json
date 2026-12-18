@@ -1,9 +1,20 @@
 {
   "name": "core-services-sdk",
-  "version": "1.4.0",
+  "version": "1.6.0",
   "main": "src/index.js",
   "type": "module",
   "types": "types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./permission-mask": {
+      "types": "./types/permission-mask/index.d.ts",
+      "default": "./src/permission-mask/index.js"
+    },
+    "./package.json": "./package.json"
+  },
   "scripts": {
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
@@ -33,20 +44,20 @@
     "amqplib": "^0.10.8",
     "date-fns": "^4.1.0",
     "dot": "^1.1.3",
-    "fastify": "^5.4.0",
+    "fastify": "^5.12.8",
     "google-libphonenumber": "^3.2.42",
     "http-status": "^2.1.0",
     "knex": "^3.1.0",
     "lodash-es": "^4.17.21",
-    "mongodb": "^6.18.0",
-    "nodemailer": "^9.0.3",
+    "mongodb": "^7.10.0",
+    "nodemailer": "^10.6.6",
     "p-retry": "^7.0.0",
     "pg": "^8.16.3",
     "pino": "^9.7.0",
     "ulid": "^3.0.1",
     "uuid": "^11.1.0",
     "xml2js": "^0.6.2",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^4.0.18",

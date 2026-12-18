@@ -44,5 +44,5 @@ export class TransportFactory {
     accessKeyId: string
     secretAccessKey: string
     region: string
-  }): any | typeof import('@sendgrid/mail')
+  }): import('nodemailer').Transporter | typeof import('@sendgrid/mail')
 }
